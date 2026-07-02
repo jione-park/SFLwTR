@@ -1,0 +1,19 @@
+# Python cache and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Downloaded datasets
+data/
+
+# Training artifacts
+*.log
+*.pt
+*.pth
+*.ckpt
+
+# Local tooling and OS files
+.idea/
+.vscode/
+.DS_Store

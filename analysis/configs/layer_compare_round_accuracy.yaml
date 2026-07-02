@@ -1,0 +1,38 @@
+x: round
+y: acc_test
+source_column: split_point
+compare_by: split_point
+input_paths:
+  - path: layer_compare_result/split_point_1/metrics.csv
+    label: split_point_1
+  - path: layer_compare_result/split_point_2/metrics.csv
+    label: split_point_2
+  - path: layer_compare_result/split_point_3/metrics.csv
+    label: split_point_3
+  - path: layer_compare_result/split_point_4/metrics.csv
+    label: split_point_4
+  - path: layer_compare_result/split_point_5/metrics.csv
+    label: split_point_5
+  - path: layer_compare_result/split_point_6/metrics.csv
+    label: split_point_6
+  - path: layer_compare_result/split_point_7/metrics.csv
+    label: split_point_7
+  - path: layer_compare_result/split_point_8/metrics.csv
+    label: split_point_8
+  - path: layer_compare_result/split_point_9/metrics.csv
+    label: split_point_9
+  - path: layer_compare_result/split_point_10/metrics.csv
+    label: split_point_10
+  - path: layer_compare_result/split_point_11/metrics.csv
+    label: split_point_11
+output_path: layer_compare_result/line_plot.png
+plot:
+  title: "Split Point Comparison: Round vs Test Accuracy"
+  xlabel: Round
+  ylabel: Test Accuracy (%)
+  marker: ""
+  linewidth: 2
+  grid: true
+  legend: true
+  figsize: [10, 6]
+  dpi: 150

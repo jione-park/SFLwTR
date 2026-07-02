@@ -1,0 +1,22 @@
+x: round
+y: acc_test
+source_column: run
+compare_by: run
+input_paths:
+  - path: results_SFLV1_EViT/20260701_153222/metrics.csv
+    label: keep_rate=0.7 runA
+  - path: results_SFLV1_EViT/ratio_0.7_200/metrics.csv
+    label: keep_rate=0.7 runB
+  - path: results_SFLV1_EViT/20260701_153309/metrics.csv
+    label: keep_rate=0.1
+output_path: analysis/evit_keep_rate_compare.png
+plot:
+  title: EViT SFL Keep Rate Comparison
+  xlabel: Round
+  ylabel: Test Accuracy (%)
+  marker: ""
+  linewidth: 2
+  grid: true
+  legend: true
+  figsize: [9, 5.5]
+  dpi: 150

@@ -1,0 +1,41 @@
+x: round
+y: total_mib
+source_column: split_point
+compare_by: split_point
+input_paths:
+  - path: layer_compare_result/split_point_1/communication.csv
+    label: split=01
+  - path: layer_compare_result/split_point_2/communication.csv
+    label: split=02
+  - path: layer_compare_result/split_point_3/communication.csv
+    label: split=03
+  - path: layer_compare_result/split_point_4/communication.csv
+    label: split=04
+  - path: layer_compare_result/split_point_5/communication.csv
+    label: split=05
+  - path: layer_compare_result/split_point_6/communication.csv
+    label: split=06
+  - path: layer_compare_result/split_point_7/communication.csv
+    label: split=07
+  - path: layer_compare_result/split_point_8/communication.csv
+    label: split=08
+  - path: layer_compare_result/split_point_9/communication.csv
+    label: split=09
+  - path: layer_compare_result/split_point_10/communication.csv
+    label: split=10
+  - path: layer_compare_result/split_point_11/communication.csv
+    label: split=11
+aggregation:
+  method: sum
+  group_by: [round, split_point]
+output_path: layer_compare_result/round_comm_line_plot.png
+plot:
+  title: "Layer Compare: Round vs Communication"
+  xlabel: Round
+  ylabel: Total Communication per Round (MiB)
+  marker: ""
+  linewidth: 2
+  grid: true
+  legend: true
+  figsize: [11, 6.5]
+  dpi: 150

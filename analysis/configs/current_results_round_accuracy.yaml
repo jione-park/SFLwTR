@@ -1,0 +1,22 @@
+x: round
+y: acc_test
+source_column: experiment
+compare_by: experiment
+input_paths:
+  - path: results_SFLV1_DeiT/20260626_091405/metrics.csv
+    label: DeiT split=3 keep=1.0
+  - path: results_SFLV1_EViT/ratio_0.7_200/metrics.csv
+    label: EViT split=3 keep=0.7
+  - path: results_SFLV1_ViT_Tiny/test_smoke/metrics.csv
+    label: ViT-Tiny smoke
+output_path: analysis/line_plot.png
+plot:
+  title: Round vs Test Accuracy
+  xlabel: Round
+  ylabel: Test Accuracy (%)
+  marker: ""
+  linewidth: 2
+  grid: true
+  legend: true
+  figsize: [9, 5.5]
+  dpi: 150

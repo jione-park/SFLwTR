@@ -1,0 +1,22 @@
+x: round
+y: acc_test
+source_column: keep_rate
+compare_by: keep_rate
+input_paths:
+  - path: results_SFLV1_EViT/ratio_0.1_200/metrics.csv
+    label: keep_rate=0.1
+  - path: results_SFLV1_EViT/ratio_0.5_200/metrics.csv
+    label: keep_rate=0.5
+  - path: results_SFLV1_EViT/ratio_0.7_200/metrics.csv
+    label: keep_rate=0.7
+output_path: results_SFLV1_EViT/keep_rate_0.1_0.5_0.7_round_acc.png
+plot:
+  title: "EViT SFL: Keep Rate vs Test Accuracy"
+  xlabel: Round
+  ylabel: Test Accuracy (%)
+  marker: ""
+  linewidth: 2.5
+  grid: true
+  legend: true
+  figsize: [9, 5.5]
+  dpi: 150

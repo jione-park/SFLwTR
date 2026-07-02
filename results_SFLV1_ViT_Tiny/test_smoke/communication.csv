@@ -1,0 +1,2 @@
+round,client,train_c2s_activation_bytes,train_c2s_label_bytes,train_s2c_gradient_bytes,eval_c2s_activation_bytes,eval_c2s_label_bytes,eval_s2c_bytes,train_c2s_total_bytes,train_s2c_total_bytes,eval_c2s_total_bytes,eval_s2c_total_bytes,total_c2s_bytes,total_s2c_bytes,total_bytes,total_mib
+1,1,3194880,512,3194880,1597440,256,0,3195392,3194880,1597696,0,4793088,3194880,7987968,7.617919921875

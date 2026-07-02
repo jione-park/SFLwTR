@@ -1,0 +1,14 @@
+x: round
+y: acc_test
+input_path: results/metrics.csv
+output_path: results/round_accuracy.png
+plot:
+  title: Round vs Test Accuracy
+  xlabel: Round
+  ylabel: Test Accuracy (%)
+  marker: ""
+  linewidth: 2
+  grid: true
+  legend: false
+  figsize: [8, 5]
+  dpi: 150
